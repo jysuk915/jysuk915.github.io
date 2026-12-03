@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/research/ai.html",
+    "listing": "/publications.html",
     "items": []
   },
   {
@@ -12,15 +12,15 @@
     ]
   },
   {
-    "listing": "/publications.html",
-    "items": []
-  },
-  {
-    "listing": "/research/activism.html",
+    "listing": "/research/ai.html",
     "items": []
   },
   {
     "listing": "/research/multimodal.html",
+    "items": []
+  },
+  {
+    "listing": "/research/activism.html",
     "items": []
   }
 ]

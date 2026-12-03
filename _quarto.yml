@@ -1,8 +1,5 @@
 project:
   type: website
-  render:
-    - "*.qmd"
-    - "!cv.qmd"
   resources:
     - CNAME
 
@@ -23,6 +20,8 @@ website:
         href: publications.qmd
       - text: CEM lab
         href: https://cemlab.github.io/index.html
+      - text: CV
+        href: cv.qmd
 
 format:
   html:

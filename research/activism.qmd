@@ -2,7 +2,7 @@
 title: "Networked Activism, Gender Justice, and Backlash"
 description: "Power, Visibility, and Political Contestation"
 image: activism.jpeg
-order: 1
+order: 2
 #bibliography: /Users/jiyoun/My Drive/06 CV/website/bibtex.bib
 #csl: /Users/jiyoun/My Drive/06 CV/website/apa-cv.csl
 
@@ -11,14 +11,15 @@ listing:
   contents: featured_activism.yml
   type: grid
   sort: "date desc"
-  page-size: 6
+  date-format: "YYYY"
+  page-size: 9
   fields: [date, title, description]
   filter-ui: false
   sort-ui: false
   categories: false
 ---
 
-I examine how marginalized communities — especially women, survivors of sexual violence, and racial and ethnic minorities — use digital platforms to build solidarity and transform personal testimony into collective political action. A central finding of this work is that visibility for marginalized groups is not simply enabling; it is also a site of political struggle in which amplification and backlash are structurally linked. My research traces how activist discourse travels across platforms, hybridizes across geo-linguistic contexts, and becomes the object of partisan contestation as it gains public prominence.
+I examine how social groups use digital platforms to transform personal testimony into collective expression, and how that visibility generates contestation. My early work showed that #MeToo's rapid spread depended on networked acknowledgment: the accumulation of shared testimony and expressions of solidarity that created the conditions for connective action. Later work shows that platforms structure feminist discourse differently and that movement discourse hybridizes as it travels across countries and languages. More recently, I trace how discourse rooted in personal experience becomes an object of backlash and partisan polarization as it gains prominence, including how "woke" and DEI discourse are politicized through textual and visual framing across platforms.
 
 ### Key Research Questions
 

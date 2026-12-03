@@ -6,3 +6,5 @@ _site/
 .codex-write-test
 
 /.quarto/
+
+**/*.quarto_ipynb

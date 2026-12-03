@@ -24,7 +24,7 @@ I am an Assistant Professor in the **Department of Communication** at the **Univ
 
 
 ::: {.affiliation-list}
-[Digital Politics and Gender]{.badge} [Generative AI and Trust]{.badge} [Multimodal Credibility]{.badge} [Computational Social Science]{.badge}
+[Generative AI and Trust]{.badge} [Digital Politics and Gender]{.badge} [Multimodal Visibility and Credibility]{.badge} [Computational Social Science]{.badge}
 :::
 
 [Learn More About Me →](about.qmd) | [View all Research Streams →](research.qmd) 

@@ -4,8 +4,14 @@
   path: "https://doi.org/10.1093/ct/qtaf011"
 
 - title: "Trending women in STEM: Visual space-making on TikTok"
-  date: "2026-01-01"
-  description: "**Journal**: New Media & Society (In Press)"
+  date: "2026-04-10"
+  description: "**Journal**: New Media & Society<br>[{{< fa link >}} DOI](https://doi.org/10.1177/14614448261433481)"
+  path: "https://doi.org/10.1177/14614448261433481"
+
+- title: "Beyond the post: Effects of vividness dominance on attention and recall of visual misinformation on social media"
+  date: "2026-05-22"
+  description: "**Journal**: Computers in Human Behavior<br>[{{< fa link >}} DOI](https://doi.org/10.1016/j.chb.2026.109058)"
+  path: "https://doi.org/10.1016/j.chb.2026.109058"
 
 - title: "Our Digital World: Media and Misinformation"
   date: "2025-02-25"
@@ -15,3 +21,8 @@
 - title: "Vivid and emotional lies: Multimodal persuasion and engagement in anti-vaccine movements on social media"
   date: "2025-11-20"
   description: "**Conference**: National Communication Association"
+
+- title: "Rethinking digital trace inference in political communication: Evidence from a simulated platform experiment"
+  date: "2026-09-15"
+  description: "**Journal**: Journal of Information Technology & Politics<br>[{{< fa link >}} DOI](https://doi.org/10.1080/19331681.2026.2731442)"
+  path: "https://doi.org/10.1080/19331681.2026.2731442"

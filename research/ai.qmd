@@ -2,12 +2,13 @@
 title: "AI-Mediated Communication and Public Trust"
 description: "How AI Reshapes Visibility, Credibility, and Trust"
 image: ai.jpeg
-order: 2
+order: 1
 listing:
   id: featured-work3
   contents: featured_ai.yml
   type: grid
   sort: "date desc"
+  date-format: "YYYY"
   page-size: 6
   fields: [date, title, description]
   filter-ui: false
@@ -15,14 +16,14 @@ listing:
   categories: false
 ---
 
-If platforms have long influenced what people see and trust, generative AI intensifies those dynamics by increasingly mediating how information is produced, recommended, and interpreted. This emerging line of inquiry examines how AI reshapes the information environments in which visibility and credibility are constructed — extending the same framework that organizes my research on activism and multimodal credibility. My work develops theoretical frameworks for understanding trust in AI systems, analyzes public discourse about generative AI, and tests how AI-mediated environments shape political perceptions and bias.
+If platforms have long influenced what people see and trust, generative AI intensifies those dynamics by mediating how information is produced, recommended, moderated, and interpreted. My work advances a multilevel framework that treats generative AI as a layered sociotechnical system and explains how trust forms and transfers across content, agent, system, organization, and phenomenon. Empirically, I study how publics talk about and evaluate AI at scale, and how the perceived prevalence of AI content shapes trust in what people see and in the platforms that carry it. I am extending this work from audience judgments to the automated classifications that govern public expression, asking whether AI moderation disproportionately burdens people who describe harm in order to seek acknowledgment and support.
 
 ### Key Research Questions
 
--   How do people form and direct trust toward different components of AI systems?
--   How does generative AI reshape public discourse, expertise, and credibility?
--   How do AI-mediated environments shape political perceptions and trust?
--   What are social, political, and cultural implications of AI literacy?
+-   How do people form and transfer trust across the different levels of AI systems?
+-   How do publics make sense of generative AI, and how does perceived AI prevalence shape trust?
+-   How do automated safety judgments distinguish harmful speech from speech that describes harm to challenge it?
+-   How do national governance and media contexts shape trust in AI comparatively?
 
 ### Featured Work
 ::: {#featured-work3}

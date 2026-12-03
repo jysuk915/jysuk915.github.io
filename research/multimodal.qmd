@@ -1,6 +1,6 @@
 ---
-title: "Multimodal Credibility and Belief"
-description: "How Presentation Shapes What People Trust"
+title: "Multimodal Visibility and Credibility"
+description: "How Presentation Shapes Attention and Visibility"
 image: multimodal.jpeg
 order: 3
 listing:
@@ -8,6 +8,7 @@ listing:
   contents: featured_multimodal.yml
   type: grid
   sort: "date desc"
+  date-format: "YYYY"
   page-size: 6
   fields: [date, title, description]
   filter-ui: false
@@ -15,13 +16,14 @@ listing:
   categories: false
 ---
 
-As civic discourse increasingly takes shape through image-text combinations and platform-native visual conventions, the question of what makes a claim believable can no longer be reduced to textual content alone. My work argues that credibility is produced through the interaction of content, form, affect, and platform design. This extends my broader visibility framework into the study of credibility — showing that credibility is not merely a property of information itself but is socially and visually produced through communicative forms that platform environments systematically enable or constrain.
+As everyday communication increasingly takes visual, platform-native forms, what makes a claim believable can no longer be reduced to text alone. My work argues that credibility is produced through the interaction of content, form, affect, and platform design. I co-developed the Visual Misinformation Processing Model to explain how visual-text dynamics shape the interpretation of misleading information, and I study how publics engage with science and health content on visual platforms, from women in STEM on TikTok to anti-vaccination communities. A simulated-platform experiment further shows a gap between what users engage with and what they actually attend to, which matters because engagement metrics may not reflect what people see and process.
 
 ### Key Research Questions
 
 -   How do visual-text dynamics shape the interpretation of misleading information?
 -   How is credibility socially and visually produced through platform-native communicative forms?
 -   How do visual persuasion strategies operate in contested contexts such as health misinformation and political polarization?
+-   When do engagement metrics diverge from what people actually attend to?
 
 ### Selected Work
 ::: {#featured-work2}

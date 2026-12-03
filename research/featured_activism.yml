@@ -4,11 +4,12 @@
   path: "https://doi.org/10.1080/1369118X.2025.2581014"
 
 - title: "From #StayWoke to \"Culture Wars\": How social justice discourse is separately and synergistically politicized on Twitter and YouTube"
-  date: "2026-01-01"
-  description: "**Journal**: Political Communication (In Press)"
+  date: "2026-08-31"
+  description: "**Journal**: Political Communication<br>[{{< fa link >}} DOI](https://doi.org/10.1080/10584609.2026.2717428)"
+  path: "https://doi.org/10.1080/10584609.2026.2717428"
 
 - title: "Digital feminism and anti-feminism in interaction: Relational dynamics and hybridization across seven Spanish-speaking communities on Twitter"
-  date: "2026-01-01"
+  date: "2026-03-27"
   description: "**Journal**: International Journal of Communication<br>[{{< fa link >}} DOI](https://doi.org/10.65476/p6249755)"
   path: "https://doi.org/10.65476/p6249755"
 
@@ -21,3 +22,12 @@
   date: "2024-04-25"
   description: "**Journal**: Information, Communication & Society<br>[{{< fa link >}} DOI](https://doi.org/10.1080/1369118X.2023.2219716)"
   path: "https://doi.org/10.1080/1369118X.2023.2219716"
+
+- title: "#MeToo, networked acknowledgment, and connective action: How \"empowerment through empathy\" launched a social movement"
+  date: "2021-04-01"
+  description: "**Journal**: Social Science Computer Review<br>[{{< fa link >}} DOI](https://doi.org/10.1177/0894439319864882)"
+  path: "https://doi.org/10.1177/0894439319864882"
+
+- title: "The visual politicization of \"Woke\": Partisan asymmetry in elite presence and conflict cueing on YouTube"
+  date: "2026-11-01"
+  description: "**Manuscript**: Under review"
